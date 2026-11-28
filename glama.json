@@ -1,0 +1,1 @@
+{"description":"Global weather via MET Norway, pay-per-call in USDC on Base via x402. Tools: weather_current ($0.002), weather_forecast ($0.005), health and catalog free.","homepage":"https://github.com/abangdwie/calmlet-mcp-servers","name":"global-weather","transport":{"type":"streamable-http","url":"https://weather-api.abang-dwie.workers.dev/mcp"}}
