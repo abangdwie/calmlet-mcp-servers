@@ -9,15 +9,18 @@ per tool call, inside the tool call.
 
 | Server | Endpoint | Tools | Price per call |
 | --- | --- | --- | --- |
+| **Calmlet MCP** ✅ live | `https://mcp.kamajaya.xyz/mcp` | 18 tools — all 7 APIs in one server | $0.001–$0.01 |
 | **Global Weather** ✅ live | `https://weather-api.abang-dwie.workers.dev/mcp` | `weather_current`, `weather_forecast`, `health`, `catalog` | $0.002 / $0.005 |
-| Taskmarket Data ⏳ coming soon | — | 7 tools | from $0.001 |
-| SEC Filing Watch ⏳ coming soon | — | 3 tools | $0.005–$0.01 |
-| DeFi Fundamentals ⏳ coming soon | — | 3 tools | $0.002–$0.005 |
-| FX+Macro ⏳ coming soon | — | 4 tools | $0.002–$0.005 |
+| **Taskmarket Data** ✅ live | `https://taskmarket-data-api.abang-dwie.workers.dev/mcp` | 7 tools | from $0.001 |
+| **SEC Filing Watch** ✅ live | `https://sec-filing-watch.abang-dwie.workers.dev/mcp` | 3 tools | $0.005–$0.01 |
+| **DeFi Fundamentals** ✅ live | `https://defi-fundamentals.abang-dwie.workers.dev/mcp` | 3 tools | $0.002–$0.005 |
+| **FX+Macro** ✅ live | `https://fx-macro.abang-dwie.workers.dev/mcp` | 4 tools | $0.002–$0.005 |
+| **Email Validation** ✅ live | `https://email-validation-api.abang-dwie.workers.dev/mcp` | `email_validate`, `health`, `catalog` | $0.001 |
+| **IP Geolocation** ✅ live | `https://ip-geolocation-api.abang-dwie.workers.dev/mcp` | `ip_lookup`, `health`, `catalog` | $0.001 |
 
-Global Weather is the pilot (Nov 2026). The other four servers are the same
-pattern — one MCP server per API, same payment flow — and will be added here
-as they go live.
+All seven servers are live (Nov–Dec 2026). **Calmlet MCP** is the
+recommended entry point: one server, all 18 tools, same payment flow.
+The individual servers stay live for clients that want one API only.
 
 ## Global Weather — tools
 
@@ -82,9 +85,11 @@ that verifies with a real payment.
 
 ## Registry
 
-- Official MCP Registry: `io.github.abangdwie/global-weather`
-  (`server.json` in this repo).
+- Official MCP Registry: `io.github.abangdwie/calmlet-mcp`
+  (`servers/calmlet-mcp/server.json` in this repo) plus the seven
+  individual servers (`io.github.abangdwie/<name>`, `servers/<name>/server.json`).
 - Glama: see `glama.json`.
+- Smithery: see `smithery.yaml` (remote URL listing).
 
 ## License
 
