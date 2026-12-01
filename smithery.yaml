@@ -1,0 +1,5 @@
+name: calmlet-mcp
+description: Seven live data APIs behind one MCP server. Paid per call in USDC on Base via x402.
+startCommand:
+  type: url
+  url: https://mcp.kamajaya.xyz/mcp
