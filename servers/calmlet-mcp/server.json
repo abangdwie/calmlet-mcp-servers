@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Taskmarket, SEC, DeFi, FX, Weather, Email, IP \u2014 seven APIs in one MCP server, $0.001\u2013$0.01/call.",
+  "name": "io.github.abangdwie/calmlet-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.kamajaya.xyz/mcp"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/abangdwie/calmlet-mcp-servers"
+  },
+  "version": "1.0.0"
+}
